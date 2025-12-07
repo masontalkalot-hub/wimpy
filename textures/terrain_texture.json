@@ -1,0 +1,173 @@
+{
+  "resource_pack_name": "xray",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "stone": {
+      "textures": "textures/blocks/transparent"
+    },
+    "grass_side": {
+      "textures": "textures/blocks/transparent"
+    },
+    "grass_carried": {
+      "textures": "textures/blocks/transparent"
+    },
+    "dirt": {
+      "textures": "textures/blocks/transparent"
+    },
+    "cobblestone": {
+      "textures": "textures/blocks/transparent"
+    },
+    "gravel": {
+      "textures": "textures/blocks/transparent"
+    },
+    "sand": {
+      "textures": "textures/blocks/transparent"
+    },
+    "sandstone_normal": {
+      "textures": "textures/blocks/transparent"
+    },
+    "sandstone_bottom": {
+      "textures": "textures/blocks/transparent"
+    },
+    "sandstone_top": {
+      "textures": "textures/blocks/transparent"
+    },
+    "red_sandstone_normal": {
+      "textures": "textures/blocks/transparent"
+    },
+    "red_sandstone_bottom": {
+      "textures": "textures/blocks/transparent"
+    },
+    "red_sandstone_top": {
+      "textures": "textures/blocks/transparent"
+    },
+    "bedrock": {
+      "textures": "textures/blocks/transparent"
+    },
+    "clay": {
+      "textures": "textures/blocks/transparent"
+    },
+    "hardened_clay": {
+      "textures": "textures/blocks/transparent"
+    },
+    "snow": {
+      "textures": "textures/blocks/transparent"
+    },
+    "ice": {
+      "textures": "textures/blocks/transparent"
+    },
+    "ice_packed": {
+      "textures": "textures/blocks/transparent"
+    },
+    "netherrack": {
+      "textures": "textures/blocks/transparent"
+    },
+    "soul_sand": {
+      "textures": "textures/blocks/transparent"
+    },
+    "glowstone": {
+      "textures": "textures/blocks/transparent"
+    },
+    "end_stone": {
+      "textures": "textures/blocks/transparent"
+    },
+    "obsidian": {
+      "textures": "textures/blocks/transparent"
+    },
+    "prismarine_rough": {
+      "textures": "textures/blocks/transparent"
+    },
+    "prismarine_bricks": {
+      "textures": "textures/blocks/transparent"
+    },
+    "prismarine_dark": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_white": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_black": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_gray": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_silver": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_red": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_orange": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_yellow": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_lime": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_green": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_cyan": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_blue": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_light_blue": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_purple": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_magenta": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_pink": {
+      "textures": "textures/blocks/transparent"
+    },
+    "concrete_brown": {
+      "textures": "textures/blocks/transparent"
+    },
+    "deepslate": {
+      "textures": "textures/blocks/transparent"
+    },
+    "deepslate_top": {
+      "textures": "textures/blocks/transparent"
+    },
+    "cobbled_deepslate": {
+      "textures": "textures/blocks/transparent"
+    },
+    "calcite": {
+      "textures": "textures/blocks/transparent"
+    },
+    "tuff": {
+      "textures": "textures/blocks/transparent"
+    },
+    "dripstone_block": {
+      "textures": "textures/blocks/transparent"
+    },
+    "andesite": {
+      "textures": "textures/blocks/transparent"
+    },
+    "diorite": {
+      "textures": "textures/blocks/transparent"
+    },
+    "granite": {
+      "textures": "textures/blocks/transparent"
+    },
+    "basalt_side": {
+      "textures": "textures/blocks/transparent"
+    },
+    "basalt_top": {
+      "textures": "textures/blocks/transparent"
+    },
+    "blackstone": {
+      "textures": "textures/blocks/transparent"
+    }
+  }
+}
