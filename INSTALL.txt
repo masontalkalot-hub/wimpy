@@ -1,0 +1,93 @@
+MINECRAFT BEDROCK X-RAY PACK - INSTALLATION GUIDE
+==================================================
+
+IMPORTANT: This pack is for BEDROCK EDITION ONLY
+(Windows 10/11, Xbox, PlayStation, Switch, Mobile - NOT Java Edition)
+
+=== WINDOWS 10/11 INSTALLATION ===
+
+Step 1: Download/Clone this repository to your computer
+
+Step 2: Open File Explorer and navigate to:
+   C:\Users\[YourUsername]\AppData\Local\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs
+
+   QUICK WAY: Press Win+R, paste this, and press Enter:
+   %localappdata%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs
+
+Step 3: Copy the ENTIRE folder (containing manifest.json, pack_icon.png, textures folder, etc.)
+        into the resource_packs folder
+
+Step 4: The folder structure should look like this:
+   resource_packs/
+   └── XRay-Pack-Folder/  (you can rename this to anything)
+       ├── manifest.json
+       ├── pack_icon.png
+       ├── textures/
+       │   ├── terrain_texture.json
+       │   └── blocks/
+       │       └── transparent.png
+       └── README.md
+
+Step 5: Launch Minecraft Bedrock Edition
+
+Step 6: Click "Settings" → "Global Resources"
+
+Step 7: Find "X-Ray Resource Pack" in the "Available" section on the right
+
+Step 8: Click the "+" button or click the pack to move it to "Active" on the left
+
+Step 9: Click outside the menu or press ESC to return to the main menu
+
+Step 10: Create a new world or load an existing one - X-Ray is now active!
+
+=== TROUBLESHOOTING ===
+
+Problem: Pack shows as "Unavailable" (greyed out)
+Solutions:
+- Make sure you're running Minecraft Bedrock 1.16.0 or newer
+- Check that manifest.json is in the root of the pack folder
+- Verify all files are present (manifest.json, pack_icon.png, textures folder)
+- Try renaming the folder to something simple like "XRay"
+- Restart Minecraft completely
+
+Problem: Pack doesn't appear at all
+Solutions:
+- Double-check you placed it in the correct folder
+- Make sure it's in resource_packs, NOT behavior_packs
+- Restart Minecraft
+- Check folder permissions (shouldn't be read-only)
+
+Problem: Pack is active but blocks aren't transparent
+Solutions:
+- Make sure the pack is at the TOP of the Active packs list
+- Try removing other resource packs temporarily
+- Create a NEW world with the pack active
+- Verify textures/terrain_texture.json exists
+
+=== ANDROID/iOS QUICK INSTALL ===
+
+1. Rename the entire folder to have .mcpack extension
+2. Open the .mcpack file on your device
+3. Minecraft will auto-import it
+4. Go to Settings → Global Resources and activate
+
+=== WHAT TO EXPECT ===
+
+When working correctly, you'll see through:
+✓ Stone, Cobblestone, Deepslate
+✓ Dirt, Grass
+✓ Sand, Sandstone, Gravel
+✓ Netherrack, End Stone
+✓ Obsidian, Bedrock
+✓ And 40+ other common blocks
+
+You'll still see:
+✓ All Ores (Diamond, Gold, Iron, Coal, Emerald, Lapis, Redstone, Copper)
+✓ Ancient Debris
+✓ Chests and containers
+✓ Mob Spawners
+✓ Stronghold/Dungeon blocks
+✓ Nether Fortresses
+✓ Village structures
+
+Need more help? Check README.md for detailed information!
